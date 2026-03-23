@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "insomnia": {
+      "type": "local",
+      "command": ["node", "/ABSOLUTE/PATH/TO/insomnia-mcp/dist/index.js"],
+      "env": {
+        "INSOMNIA_DB_PATH": ""
+      }
+    }
+  }
+}

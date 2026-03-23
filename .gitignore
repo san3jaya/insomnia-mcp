@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor directories
+.idea/
+.vscode/
+.cursor/
+.zed/
+*.swp
+*.swo
+*~
+
+# Coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Lock files (optional - uncomment if you don't want to track)
+# package-lock.json
+
+# MCP config files — may contain auth tokens or local absolute paths.
+# Copy from configs/ templates and customise locally; do not commit.
+insomnia-mcp.config.json
+.insomnia-mcp.json

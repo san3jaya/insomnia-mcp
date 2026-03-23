@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "insomnia": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/insomnia-mcp/dist/index.js"],
+      "env": {
+        "INSOMNIA_DB_PATH": ""
+      }
+    }
+  }
+}

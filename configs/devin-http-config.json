@@ -1,0 +1,8 @@
+{
+  "_note": "Devin connects via HTTP/SSE. Start insomnia-mcp in HTTP mode first, then add this URL in Devin Settings → MCP → Add Server.",
+  "_start_command": "node /path/to/insomnia-mcp/dist/index.js --transport http --host 0.0.0.0 --port 3282",
+  "url": "http://YOUR_SERVER_IP:3282/mcp",
+  "_with_auth": "node /path/to/insomnia-mcp/dist/index.js --transport http --host 0.0.0.0 --port 3282 --auth-token mysecrettoken",
+  "url_with_auth": "http://YOUR_SERVER_IP:3282/mcp",
+  "_auth_header": "Authorization: Bearer mysecrettoken"
+}

@@ -1,0 +1,33 @@
+# insomnia-mcp — IDE & Tool Configurations
+#
+# This directory contains ready-to-use config snippets for every supported tool.
+# Run `npm run setup` to auto-detect installed tools and write configs automatically.
+#
+# Manual config file locations:
+#
+#   VS Code (project)  : .vscode/mcp.json          ← already created in this repo
+#   VS Code (global)   : ~/Library/Application Support/Code/User/mcp.json  (macOS)
+#                        ~/.config/Code/User/mcp.json                       (Linux)
+#                        %APPDATA%\Code\User\mcp.json                       (Windows)
+#
+#   Cursor (project)   : .cursor/mcp.json           ← already created in this repo
+#   Cursor (global)    : ~/.cursor/mcp.json
+#
+#   Windsurf (global)  : ~/.codeium/windsurf/mcp_config.json
+#
+#   Zed (project)      : .zed/settings.json         ← already created in this repo
+#   Zed (global)       : ~/.config/zed/settings.json
+#
+#   PHPStorm (project) : .idea/mcp.xml              ← already created in this repo
+#   PHPStorm (global)  : via Settings → Tools → AI Assistant → MCP Servers
+#
+#   OpenCode (global)  : ~/.config/opencode/config.json
+#
+#   Devin              : Settings → MCP → Add Server → HTTP URL
+#                        Use: http://YOUR_HOST:3282/mcp  (requires --transport http)
+#
+#   Claude Desktop     : ~/Library/Application Support/Claude/claude_desktop_config.json  (macOS)
+#                        ~/.config/Claude/claude_desktop_config.json                       (Linux)
+#                        %APPDATA%\Claude\claude_desktop_config.json                       (Windows)
+#
+#   Claude Code        : claude mcp add --scope global insomnia node /path/to/dist/index.js
